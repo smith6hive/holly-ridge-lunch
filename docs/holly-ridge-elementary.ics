@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-11-23@holly-ridge-lunch
-DTSTAMP:20261123T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:HRES: Hot Dog / Ch Filled Piz Sticks
-DESCRIPTION:Entrees: Butterball Turkey Hot Dog\, Cheese Filled Pizza Sticks
- \nGrab and go: Strawberry Yogurt Box\nVegetables: Baked Crinkle Cut French
-  Fries\, BBQ Pinto Beans\, Marinara\nFresh Fruits: Fresh Bananas\, Fresh G
- rapes
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-11-24@holly-ridge-lunch
 DTSTAMP:20261124T000000Z
 DTSTART;VALUE=DATE:20261124
@@ -40,7 +28,7 @@ SUMMARY:HRES: Orange Popcrn Ckn & Bowl / Ckn Dmplngs
 DESCRIPTION:Entrees: Orange Popcorn Chicken & Rice Bowl\, Chicken & Vegetab
  le Dumplings\nGrab and go: Strawberry Yogurt Box\nGrains: Whole Grain Garl
  ic Flatbread\nVegetables: Ginger Glazed Carrots\, Steamed Buttered Broccol
- i\nFruits: 100% Juice Frozen Fruit Cup\, Black Cheery
+ i\nFresh Fruits: Fresh Sweet Apple Slices\, Fresh Oranges
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
