@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-11-24@holly-ridge-lunch
-DTSTAMP:20261124T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:HRES: Ch Piz / Personal Pep Piz
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Personal Pepperoni Pizza\
- nGrab and go: Strawberry Yogurt Box\nFresh Fruits: Fresh Sweet Apple Slice
- s\nFresh Vegetables: Fresh Tossed Salad\, Fresh Baby Carrots\, Fresh Cucum
- ber Sticks
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-11-30@holly-ridge-lunch
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261130
@@ -36,11 +24,11 @@ UID:hres-2026-12-01@holly-ridge-lunch
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:HRES: Beef Nachos / Nacho Ch Sauce / Peach Parf
-DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\, Vanilla Yogurt & Pe
- ach Parfait\nGrab and go: Strawberry Banana Yogurt Box\nGrains: WG Tortill
- a Chips\nVegetables: Buttered Corn\, Seasoned Black Beans\nFruits: Strawbe
- rry Applesauce Cup
+SUMMARY:HRES: Beef Nachos / Nacho Ch Sauce
+DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\nGrab and go: Strawbe
+ rry Yogurt Box\nGrains: WG Tortilla Chips\nVegetables: Buttered Corn\, Sea
+ soned Black Beans\nFruits: 100% Grape Juice\nFresh Vegetables: Fresh Baby 
+ Carrots\nCondiment: Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -48,10 +36,12 @@ UID:hres-2026-12-02@holly-ridge-lunch
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:HRES: Mac & Ch / Ch Filled Piz Sticks / Peach Parf
+SUMMARY:HRES: Mac & Ch / Ch Filled Piz Sticks
 DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
- a Sticks\, Vanilla Yogurt & Peach Parfait\nVegetables: Marinara\, Savory G
- reen Beans\, Steamed Broccoli\nFruits: Strawberry Cup
+ a Sticks\, Strawberry Yogurt Box with Crackers\, Seaside Fish Filet Sandwi
+ ch\nGrains: Fresh Baked Dinner Roll\nVegetables: Marinara\, Savory Green B
+ eans\, Steamed Broccoli\, Glazed Carrots\nFruits: 100% Juice Frozen Fruit 
+ Cup\, Green Apple
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
