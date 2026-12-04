@@ -49,11 +49,11 @@ UID:hres-2026-12-03@holly-ridge-lunch
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:HRES: Bkd Popcrn Ckn / Hot Dog
-DESCRIPTION:Entrees: Baked Popcorn Chicken\, Butterball Turkey Hot Dog\nGra
- b and go: Strawberry Yogurt Box\nGrains: Fresh Baked Dinner Roll\nVegetabl
- es: Vegetarian Baked Beans\, Baked Crinkle Cut French Fries\nFruits: 100% 
- Apple Juice
+SUMMARY:HRES: Bkd Popcrn Ckn / Hot Dog / Bkd Ckn Bites
+DESCRIPTION:Entrees: Baked Popcorn Chicken\, Butterball Turkey Hot Dog\, Ba
+ ked Chicken Bites\, Strawberry Yogurt Box with Crackers\nGrains: Fresh Bak
+ ed Dinner Roll\nVegetables: Vegetarian Baked Beans\, Crispy Baked Potato T
+ ots\nFruits: Diced Peaches
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
