@@ -191,4 +191,16 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Manager
  ces\nFresh Vegetables: Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-04@holly-ridge-lunch
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:HRMS: Ch/Pep Piz / Ckn Dmplngs / Blubry Parf
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Chicken
+  & Vegetable Dumplings\, Vanilla Yogurt & Blueberry Parfait\nVegetables: G
+ inger Glazed Carrots\, Mixed Vegetable Medley\nFruits: 100% Juice Frozen F
+ ruit Cup\, Watermelon
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
