@@ -203,4 +203,16 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Chicken
  ruit Cup\, Watermelon
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-05@holly-ridge-lunch
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:HRMS: Ckn Filet/Spcy / Southwest Bean & Ch Taquitos
+DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
+ Brioche Bun\, Southwest Bean & Cheese Taquitos\, Vanilla Yogurt & Blueberr
+ y Parfait\nVegetables: Buttered Corn\, Seasoned Black Beans\nFresh Fruits:
+  Fresh Tart Apple Slices\nCondiment: Salsa
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

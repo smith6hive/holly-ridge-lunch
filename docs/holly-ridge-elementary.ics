@@ -199,4 +199,17 @@ DESCRIPTION:Entrees: Chicken & Vegetable Dumplings\, Strawberry Yogurt Box
  , Black Cheery
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-05@holly-ridge-lunch
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:HRES: Southwest Bean & Ch Taquitos / Nacho Ch Sauce
+DESCRIPTION:Entrees: Southwest Bean & Cheese Taquitos\, Nacho Cheese Sauce\
+ , Strawberry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad
+ \, Chicken & Cheese Chalupa\nGrains: WG Tortilla Chips\nVegetables: Butter
+ ed Corn\, Seasoned Black Beans\, Spicy Pinto Beans\nFresh Fruits: Fresh Sw
+ eet Apple Slices\nCondiment: Salsa\, Sour Cream
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
