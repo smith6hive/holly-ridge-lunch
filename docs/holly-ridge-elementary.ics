@@ -212,4 +212,16 @@ DESCRIPTION:Entrees: Southwest Bean & Cheese Taquitos\, Nacho Cheese Sauce\
  eet Apple Slices\nCondiment: Salsa\, Sour Cream
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-06@holly-ridge-lunch
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:HRES: Mac & Ch / Ch Filled Piz Sticks
+DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
+ a Sticks\, Strawberry Yogurt Box with Crackers\, Crispy Chicken & Cheese C
+ hef Salad\nGrains: Fresh Baked Dinner Roll\nVegetables: Marinara\, Savory 
+ Green Beans
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

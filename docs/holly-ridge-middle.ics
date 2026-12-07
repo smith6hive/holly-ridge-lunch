@@ -215,4 +215,16 @@ DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on
   Fresh Tart Apple Slices\nCondiment: Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-06@holly-ridge-lunch
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:HRMS: Ch/Pep Piz / Mac & Ch / Blubry Parf
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Homesty
+ le Baked Macaroni & Cheese\, Vanilla Yogurt & Blueberry Parfait\nVegetable
+ s: Savory Green Beans\nFresh Fruits: Fresh Anjou Pears\nFresh Vegetables: 
+ Fresh Marinated Tomatoes
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
