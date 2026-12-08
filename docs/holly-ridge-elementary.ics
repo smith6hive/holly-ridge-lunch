@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-11-30@holly-ridge-lunch
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:HRES: Orange Popcrn Ckn & Bowl / Ckn Dmplngs
-DESCRIPTION:Entrees: Orange Popcorn Chicken & Rice Bowl\, Chicken & Vegetab
- le Dumplings\nGrab and go: Strawberry Yogurt Box\nGrains: Whole Grain Garl
- ic Flatbread\nVegetables: Ginger Glazed Carrots\, Steamed Buttered Broccol
- i\nFresh Fruits: Fresh Sweet Apple Slices\, Fresh Oranges
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-01@holly-ridge-lunch
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -75,9 +63,9 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:HRES: BBQ Ckn Drumstick / Carnival Corn Dog
 DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Carnival Corn Dog\, Crispy Chi
- cken & Cheese Chef Salad\nGrab and go: Strawberry Yogurt Box\nGrains: Fres
- h Baked Dinner Roll\nVegetables: Glazed Carrots\, Steamed Buttered Broccol
- i\nFresh Fruits: Fresh Golden Delicious Apples
+ cken & Cheese Chef Salad\, Seaside Fish Filet Sandwich\nGrab and go: Straw
+ berry Yogurt Box\nGrains: Fresh Baked Dinner Roll\nVegetables: Glazed Carr
+ ots\, Steamed Buttered Broccoli\nFresh Fruits: Fresh Bananas
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -222,6 +210,18 @@ DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
  a Sticks\, Strawberry Yogurt Box with Crackers\, Crispy Chicken & Cheese C
  hef Salad\nGrains: Fresh Baked Dinner Roll\nVegetables: Marinara\, Savory 
  Green Beans
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-07@holly-ridge-lunch
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:HRES: 3 Bean Chili / Bkd Ckn Bites
+DESCRIPTION:Entrees: Plant Based 3 Bean Chili\, Baked Chicken Bites\, Straw
+ berry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrain
+ s: Fresh Baked Dinner Roll\nVegetables: Steamed Broccoli\nFresh Fruits: Fr
+ esh Oranges\nFresh Vegetables: Fresh Baked Potato\nCondiment: Sour Cream
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
