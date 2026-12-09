@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-01@holly-ridge-lunch
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:HRES: Beef Nachos / Nacho Ch Sauce
-DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\nGrab and go: Strawbe
- rry Yogurt Box\nGrains: WG Tortilla Chips\nVegetables: Buttered Corn\, Sea
- soned Black Beans\nFruits: 100% Grape Juice\nFresh Vegetables: Fresh Baby 
- Carrots\nCondiment: Salsa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-02@holly-ridge-lunch
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
@@ -73,12 +61,12 @@ UID:hres-2026-12-08@holly-ridge-lunch
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:HRES: Ch Quesa / Hatch Chili Queso
-DESCRIPTION:Entrees: Mini Cheese Quesadillas\, Hatch Chili Queso\, Crispy C
- hicken & Cheese Chef Salad\nGrab and go: Strawberry Yogurt Box\nGrains: WG
-  Tortilla Chips\nVegetables: Ranch Style Pinto Beans\, Buttered Corn\nFrui
- ts: 100% Grape Juice\nGarnish: Shredded Iceberg Lettuce\, Fresh Diced Toma
- toes
+SUMMARY:HRES: Hatch Chili Queso / Crspy Ckn Chef Sld
+DESCRIPTION:Entrees: Hatch Chili Queso\, Crispy Chicken & Cheese Chef Salad
+ \, Mini Chicken & Cheese Quesadillas\, Strawberry Yogurt Box with Crackers
+ \nGrains: WG Tortilla Chips\nVegetables: Ranch Style Pinto Beans\, Flame R
+ oasted Corn & Jalapeno Blend\nFresh Fruits: Fresh Anjou Pears\nGarnish: Sh
+ redded Iceberg Lettuce\, Fresh Diced Tomatoes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -222,6 +210,18 @@ DESCRIPTION:Entrees: Plant Based 3 Bean Chili\, Baked Chicken Bites\, Straw
  berry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrain
  s: Fresh Baked Dinner Roll\nVegetables: Steamed Broccoli\nFresh Fruits: Fr
  esh Oranges\nFresh Vegetables: Fresh Baked Potato\nCondiment: Sour Cream
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-08@holly-ridge-lunch
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:HRES: Ch/Pep Piz / Hot Dog
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
+ all Turkey Hot Dog\, Strawberry Yogurt Box with Crackers\, Crispy Chicken 
+ & Cheese Chef Salad\nFruits: 100% Grape Juice\nFresh Vegetables: Fresh Tos
+ sed Salad\, Creamy Coleslaw
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
