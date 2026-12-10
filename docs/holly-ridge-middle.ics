@@ -8,18 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-02@holly-ridge-lunch
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:HRMS: Ch/Pep Piz / Grld Ch
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Grilled
-  Cheese Sandwich\nGrab and go: Hummus & String Cheese Box\nVegetables: Tom
- ato Soup\, Steamed Broccoli\, Spicy Pinto Beans\nFresh Fruits: Fresh Naval
-  Oranges\nFruits: Sliced Pears
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-03@holly-ridge-lunch
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203

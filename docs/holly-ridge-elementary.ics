@@ -8,19 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-02@holly-ridge-lunch
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:HRES: Mac & Ch / Ch Filled Piz Sticks
-DESCRIPTION:Entrees: Homestyle Baked Macaroni & Cheese\, Cheese Filled Pizz
- a Sticks\, Strawberry Yogurt Box with Crackers\, Seaside Fish Filet Sandwi
- ch\nGrains: Fresh Baked Dinner Roll\nVegetables: Marinara\, Savory Green B
- eans\, Steamed Broccoli\, Glazed Carrots\nFruits: 100% Juice Frozen Fruit 
- Cup\, Green Apple
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-03@holly-ridge-lunch
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
@@ -74,11 +61,11 @@ UID:hres-2026-12-09@holly-ridge-lunch
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:HRES: Hmbrg/Chzbrg / MorningStar Burger / Grld Ch
+SUMMARY:HRES: Hmbrg/Chzbrg / Grld Ch / Crspy Ckn Chef Sld
 DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
- \, MorningStar Plant Based Burger\, Grilled Cheese Sandwich\, Crispy Chick
- en & Cheese Chef Salad\nGrab and go: Strawberry Yogurt Box\nVegetables: Ba
- ked Emoticon Potatoes\, Tomato Soup\nFresh Fruits: Fresh Oranges
+ \, Grilled Cheese Sandwich\, Crispy Chicken & Cheese Chef Salad\, Chicken 
+ & Cheese Chalupa\nGrab and go: Strawberry Yogurt Box\nVegetables: Baked Em
+ oticon Potatoes\, Tomato Soup\nFresh Fruits: Fresh Oranges
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
