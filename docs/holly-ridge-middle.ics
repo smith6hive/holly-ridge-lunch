@@ -8,20 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-03@holly-ridge-lunch
-DTSTAMP:20261203T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:HRMS: Ckn Filet/Spcy / Dbl Ch Mac & Ch
-DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
- Brioche Bun\, Double Cheese Mac & Cheese\nGrab and go: Hummus & String Che
- ese Box\nGrains: Whole Grain Garlic Flatbread\nVegetables: Baked Crinkle C
- ut French Fries\, Steamed Buttered Broccoli\nFresh Fruits: Fresh Grapes\nF
- ruits: 100% Juice Frozen Fruit Cup\, Strawberry\nFresh Vegetables: Fresh T
- ossed Salad\, Fresh Baby Carrots
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-04@holly-ridge-lunch
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
