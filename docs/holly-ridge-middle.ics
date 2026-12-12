@@ -8,18 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-04@holly-ridge-lunch
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:HRMS: Ch/Pep Piz / Ckn Egg Rolls
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Chicken
-  Egg Rolls\nGrab and go: Hummus & String Cheese Box\nVegetables: Mixed Veg
- etable Medley\nFruits: 100% Apple Juice\nFresh Vegetables: Sugar Roasted B
- aby Carrots
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-07@holly-ridge-lunch
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261207
@@ -201,6 +189,18 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
  all Double Dogs\, Vanilla Yogurt & Blueberry Parfait\nFruits: 100% Apple J
  uice\nFresh Vegetables: Creamy Coleslaw\, Fresh Tossed Salad\nCondiment: H
  ot Dog Chili
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-11@holly-ridge-lunch
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:HRMS: Ch/Pep Piz / BBQ Ckn Drumstick
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, BBQ Chi
+ cken Drumstick\, Crispy Chicken & Cheese Chef Salad\nGrains: Fresh Baked D
+ inner Roll\nVegetables: Glazed Carrots\nFruits: Blueberry Cup\nFresh Veget
+ ables: Quick Pickled Cucumber Sticks
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

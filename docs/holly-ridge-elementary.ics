@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-04@holly-ridge-lunch
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:HRES: Ch/Pep Piz / Strwbry Yogurt Box w/ Crackers
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Strawbe
- rry Yogurt Box with Crackers\, Butterball Turkey Hot Dog\nFruits: 100% Jui
- ce Frozen Fruit Cup\, Green Apple\nFresh Vegetables: Fresh Baby Carrots\, 
- Fresh Tossed Salad
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-07@holly-ridge-lunch
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261207
@@ -74,10 +62,11 @@ UID:hres-2026-12-11@holly-ridge-lunch
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:HRES: Ch/Pep Piz
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\nFruits: 
- 100% Juice Frozen Fruit Cup\, Green Apple\nFresh Vegetables: Fresh Baby Ca
- rrots\, Fresh Tossed Salad
+SUMMARY:HRES: Ch/Pep Piz / Crspy Ckn Chef Sld / Chzbrg
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Crispy 
+ Chicken & Cheese Chef Salad\, Cheeseburger on Brioche Bun\nFresh Fruits: F
+ resh Sweet Apple Slices\nFresh Vegetables: Fresh Baby Carrots\, Fresh Toss
+ ed Salad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -198,6 +187,18 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
  all Turkey Hot Dog\, Strawberry Yogurt Box with Crackers\, Crispy Chicken 
  & Cheese Chef Salad\nFruits: 100% Grape Juice\nFresh Vegetables: Fresh Tos
  sed Salad\, Creamy Coleslaw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-11@holly-ridge-lunch
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:HRES: BBQ Ckn Drumstick / Veggie Fried Rice
+DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Veggie Fried Rice\, Strawberry
+  Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\, Chicken T
+ ikka Masala with Rice\nGrains: Fresh Baked Dinner Roll\nVegetables: Glazed
+  Carrots\nFresh Fruits: Fresh Sweet Apple Slices\, Fresh Bananas
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
