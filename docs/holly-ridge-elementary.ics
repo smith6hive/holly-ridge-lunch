@@ -201,4 +201,15 @@ DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Veggie Fried Rice\, Strawberry
   Carrots\nFresh Fruits: Fresh Sweet Apple Slices\, Fresh Bananas
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-12@holly-ridge-lunch
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:HRES: Nacho Ch Sauce / Ch Quesa
+DESCRIPTION:Entrees: Nacho Cheese Sauce\, Mini Cheese Quesadillas\, Strawbe
+ rry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrains:
+  WG Tortilla Chips\nVegetables: Spicy Black Beans\, Buttered Corn
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
