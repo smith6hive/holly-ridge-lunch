@@ -215,4 +215,16 @@ DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on
  Tossed Salad
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-13@holly-ridge-lunch
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:HRMS: Ch/Pep Piz / Spaghetti w/ Marin
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Spaghet
+ ti with Marinara\, Crispy Chicken & Cheese Chef Salad\nGrains: WG Garlic B
+ readstick\nVegetables: Mixed Vegetable Medley\nFruits: Sliced Peaches\nFre
+ sh Vegetables: Fresh Baby Carrots
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

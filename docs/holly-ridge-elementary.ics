@@ -212,4 +212,16 @@ DESCRIPTION:Entrees: Nacho Cheese Sauce\, Mini Cheese Quesadillas\, Strawbe
   WG Tortilla Chips\nVegetables: Spicy Black Beans\, Buttered Corn
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-13@holly-ridge-lunch
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:HRES: Bkd Ckn Bites / Spaghetti w/ Meat Sauce
+DESCRIPTION:Entrees: Baked Chicken Bites\, Spaghetti with Meat Sauce\, Stra
+ wberry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrai
+ ns: WG Garlic Breadstick\nVegetables: Mixed Vegetable Medley\nFruits: Mixe
+ d Fruit\nFresh Vegetables: Fresh Baby Carrots
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
