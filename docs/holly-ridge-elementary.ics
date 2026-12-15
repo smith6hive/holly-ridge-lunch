@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-07@holly-ridge-lunch
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:HRES: BBQ Ckn Drumstick / Carnival Corn Dog
-DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Carnival Corn Dog\, Crispy Chi
- cken & Cheese Chef Salad\, Seaside Fish Filet Sandwich\nGrab and go: Straw
- berry Yogurt Box\nGrains: Fresh Baked Dinner Roll\nVegetables: Glazed Carr
- ots\, Steamed Buttered Broccoli\nFresh Fruits: Fresh Bananas
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-08@holly-ridge-lunch
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
@@ -74,12 +62,12 @@ UID:hres-2026-12-14@holly-ridge-lunch
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:HRES: Bkd Popcrn Ckn / 3-Bean Chili
-DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili with 
- Cheddar Cheese\, Strawberry Yogurt Box with Crackers\, Crispy Chicken & Ch
- eese Chef Salad\nGrains: Fresh Baked Dinner Roll\nVegetables: Savory Green
-  Beans\, Baked Crinkle Cut French Fries\nFresh Fruits: Fresh Sweet Apple S
- lices
+SUMMARY:HRES: 3-Bean Chili / Strwbry Yogurt Box w/ Crackers
+DESCRIPTION:Entrees: Plant Based 3 Bean Chili with Cheddar Cheese\, Strawbe
+ rry Yogurt Box with Crackers\, Baked Chicken Bites\, Vanilla Yogurt & Blue
+ berry Parfait\nGrains: Fresh Baked Dinner Roll\nVegetables: Savory Green B
+ eans\, Baked Crinkle Cut French Fries\nFresh Fruits: Fresh Sweet Apple Sli
+ ces\, Fresh Bananas\nFresh Vegetables: Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -222,6 +210,20 @@ DESCRIPTION:Entrees: Baked Chicken Bites\, Spaghetti with Meat Sauce\, Stra
  wberry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrai
  ns: WG Garlic Breadstick\nVegetables: Mixed Vegetable Medley\nFruits: Mixe
  d Fruit\nFresh Vegetables: Fresh Baby Carrots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-14@holly-ridge-lunch
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:HRES: Hmbrg/Chzbrg / MorningStar Burger / Grld Ch
+DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
+ \, MorningStar Plant Based Burger\, Grilled Cheese Sandwich\, Strawberry Y
+ ogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nVegetables: 
+ Baked Straight Cut French Fries\, Tomato Soup\nFresh Fruits: Fresh Sweet A
+ pple Slices\nGarnish: Fresh Sliced Tomatoes\, Pickle Chips\, Shredded Iceb
+ erg Lettuce
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
