@@ -8,19 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-08@holly-ridge-lunch
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:HRES: Hatch Chili Queso / Crspy Ckn Chef Sld
-DESCRIPTION:Entrees: Hatch Chili Queso\, Crispy Chicken & Cheese Chef Salad
- \, Mini Chicken & Cheese Quesadillas\, Strawberry Yogurt Box with Crackers
- \nGrains: WG Tortilla Chips\nVegetables: Ranch Style Pinto Beans\, Flame R
- oasted Corn & Jalapeno Blend\nFresh Fruits: Fresh Anjou Pears\nGarnish: Sh
- redded Iceberg Lettuce\, Fresh Diced Tomatoes
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-09@holly-ridge-lunch
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
@@ -75,11 +62,12 @@ UID:hres-2026-12-15@holly-ridge-lunch
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:HRES: Beef Nachos / Nacho Ch Sauce
-DESCRIPTION:Entrees: Beef Nachos\, Nacho Cheese Sauce\, Strawberry Yogurt B
- ox with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrains: WG Tortilla
-  Chips\nVegetables: Buttered Corn\, Seasoned Black Beans\nFresh Fruits: Fr
- esh Oranges\nCondiment: Salsa
+SUMMARY:HRES: Ckn Filet/Spcy / Nacho Ch Sauce
+DESCRIPTION:Entrees: Nacho Cheese Sauce\, Strawberry Yogurt Box with Cracke
+ rs\, Chicken Filet on Brioche Bun\, Spicy Chicken Filet on Brioche Bun\, V
+ anilla Yogurt & Blueberry Parfait\nGrains: WG Tortilla Chips\nVegetables: 
+ Buttered Corn\, Seasoned Black Beans\nFresh Fruits: Fresh Oranges\nFresh V
+ egetables: Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -224,6 +212,18 @@ DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
  Baked Straight Cut French Fries\, Tomato Soup\nFresh Fruits: Fresh Sweet A
  pple Slices\nGarnish: Fresh Sliced Tomatoes\, Pickle Chips\, Shredded Iceb
  erg Lettuce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-15@holly-ridge-lunch
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:HRES: Ch/Pep Piz / Carnival Corn Dog
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Carniva
+ l Corn Dog\, Strawberry Yogurt Box with Crackers\, Crispy Chicken & Cheese
+  Chef Salad\nVegetables: BBQ Pinto Beans\nFruits: 100% Juice Frozen Fruit 
+ Cup\, Strawberry Lemonade\nFresh Vegetables: Fresh Tossed Salad
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -8,18 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-08@holly-ridge-lunch
-DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:HRMS: Ckn Filet/Spcy / Ch Quesa / Crspy Ckn Chef Sld
-DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
- Brioche Bun\, Mini Cheese Quesadillas\, Crispy Chicken & Cheese Chef Salad
- \nVegetables: Flame Roasted Corn & Jalapeno Blend\, Ranch Style Pinto Bean
- s\nFresh Fruits: Fresh Cantaloupe
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-09@holly-ridge-lunch
 DTSTAMP:20261209T000000Z
 DTSTART;VALUE=DATE:20261209
@@ -78,9 +66,8 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:HRMS: Ckn Filet/Spcy / Swicy Ckn Filet / Blubry Parf
 DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
  Brioche Bun\, Swicy Chicken Filet on Brioche Bun\, Vanilla Yogurt & Bluebe
- rry Parfait\nGrab and go: Hummus & String Cheese Box\nGrains: WG Tortilla 
- Chips\nVegetables: Seasoned Black Beans\, Buttered Corn\nFresh Fruits: Fre
- sh Oranges
+ rry Parfait\nGrab and go: Hummus & String Cheese Box\nVegetables: Seasoned
+  Black Beans\, Buttered Corn\nFresh Fruits: Fresh Oranges
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -90,9 +77,9 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:HRMS: Ch/Pep Piz / Rotini Marin
 DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Baked R
- otini & Marinara\nGrab and go: Hummus & String Cheese Box\nGrains: WG Garl
- ic Breadstick\nFresh Fruits: Fresh Cantaloupe\nFresh Vegetables: Fresh Tos
- sed Salad\, Fresh Baby Carrots
+ otini & Marinara\nGrains: Fresh Baked Dinner Roll\nFresh Fruits: Fresh Man
+ darin Oranges\nBreakfast Entree: Whole Grain Buttered Toast\nFresh Vegetab
+ les: Fresh Tossed Salad\, Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -228,6 +215,18 @@ DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Swicy Chicken Filet on
  es: Tomato Soup\, Baked Straight Cut French Fries\nFresh Fruits: Fresh Ban
  anas\nGarnish: Shredded Iceberg Lettuce\, Pickle Chips\, Fresh Sliced Toma
  toes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-15@holly-ridge-lunch
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:HRMS: Ch/Pep Piz / Dbl Dogs / Crspy Ckn Chef Sld
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
+ all Double Dogs\, Crispy Chicken & Cheese Chef Salad\nVegetables: Ranch St
+ yle Pinto Beans\nFruits: 100% Juice Frozen Fruit Cup\, Strawberry\nFresh V
+ egetables: Fresh Caprese Salad\nCondiment: Hot Dog Chili
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
