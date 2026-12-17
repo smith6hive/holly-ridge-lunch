@@ -8,19 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-09@holly-ridge-lunch
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:HRMS: Ch/Pep Piz / Hmbrg/Chzbrg / Blubry Parf
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Hamburg
- er on Brioche Bun\, Cheeseburger on Brioche Bun\, Vanilla Yogurt & Blueber
- ry Parfait\nGrab and go: Hummus & String Cheese Box\nVegetables: Garlic Gr
- een Beans\, Baked Sweet Potato Fries\nFresh Fruits: Fresh Golden Delicious
-  Apples\nGarnish: Shredded Iceberg Lettuce\, Pickle Chips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-10@holly-ridge-lunch
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -75,11 +62,10 @@ UID:hrms-2026-12-16@holly-ridge-lunch
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:HRMS: Ch/Pep Piz / Rotini Marin
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Baked R
- otini & Marinara\nGrains: Fresh Baked Dinner Roll\nFresh Fruits: Fresh Man
- darin Oranges\nBreakfast Entree: Whole Grain Buttered Toast\nFresh Vegetab
- les: Fresh Tossed Salad\, Fresh Baby Carrots
+SUMMARY:HRMS: Ch/Pep Piz / Spaghetti w/ Marin
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Spaghet
+ ti with Marinara\nGrains: Fresh Baked Dinner Roll\nFresh Fruits: Fresh Man
+ darin Oranges\nFresh Vegetables: Fresh Tossed Salad\, Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -87,11 +73,11 @@ UID:hrms-2026-12-17@holly-ridge-lunch
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:HRMS: Ckn Filet/Spcy / Hatch Chili Queso
+SUMMARY:HRMS: Ckn Filet/Spcy / Seasoned Beef Nachos
 DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
- Brioche Bun\, Hatch Chili Queso\nGrab and go: Hummus & String Cheese Box\n
- Grains: WG Tortilla Chips\nVegetables: Steamed Buttered Broccoli\, Baked C
- rinkle Cut French Fries\nFresh Fruits: Fresh Red Delicious Apples
+ Brioche Bun\, Seasoned Beef Nachos\nGrab and go: Hummus & String Cheese Bo
+ x\nGrains: WG Tortilla Chips\nVegetables: Steamed Buttered Broccoli\, Home
+ style Mashed Potatoes\nFruits: 100% Fruit Blend Juice
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -99,11 +85,10 @@ UID:hrms-2026-12-18@holly-ridge-lunch
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:HRMS: Ch/Pep Piz / Manager's Choice Entree / Hot Dog
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Manager
- 's Choice Entree\, Butterball Turkey Hot Dog\nGrab and go: Hummus & String
-  Cheese Box\nVegetables: Buttered Corn\nFresh Fruits: Fresh Tart Apple Sli
- ces\nFresh Vegetables: Fresh Baby Carrots
+SUMMARY:HRMS: Ch/Pep Piz / Hot Dog
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
+ all Turkey Hot Dog\nGrab and go: Hummus & String Cheese Box\nVegetables: B
+ uttered Corn\, Seasoned Carrots\nFruits: Sliced Pears
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

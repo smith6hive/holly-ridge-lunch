@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-09@holly-ridge-lunch
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:HRES: Hmbrg/Chzbrg / Grld Ch / Crspy Ckn Chef Sld
-DESCRIPTION:Entrees: Hamburger on Brioche Bun\, Cheeseburger on Brioche Bun
- \, Grilled Cheese Sandwich\, Crispy Chicken & Cheese Chef Salad\, Chicken 
- & Cheese Chalupa\nGrab and go: Strawberry Yogurt Box\nVegetables: Baked Em
- oticon Potatoes\, Tomato Soup\nFresh Fruits: Fresh Oranges
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-10@holly-ridge-lunch
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -75,11 +63,11 @@ UID:hres-2026-12-16@holly-ridge-lunch
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:HRES: Bkd Mozz Ch Sticks / Spaghetti w/ Meat Sauce
-DESCRIPTION:Entrees: Baked Mozzarella Cheese Sticks\, Spaghetti with Meat S
- auce\, Strawberry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef 
- Salad\nGrains: Garlic Butter Dinner Roll\, WG Garlic Breadstick\nVegetable
- s: Marinara\, Steamed Broccoli\nFresh Fruits: Fresh Cantaloupe
+SUMMARY:HRES: Bkd Mozz Ch Sticks / Rotini w/ Marin
+DESCRIPTION:Entrees: Baked Mozzarella Cheese Sticks\, Rotini with Marinara\
+ , Strawberry Yogurt Box with Crackers\, Vanilla Yogurt & Blueberry Parfait
+ \nGrains: WG Garlic Breadstick\nVegetables: Marinara\nFresh Fruits: Fresh 
+ Oranges\nFresh Vegetables: Fresh Baby Carrots\, Fresh Tossed Salad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -87,9 +75,11 @@ UID:hres-2026-12-17@holly-ridge-lunch
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:HRES: Strwbry Yogurt Box w/ Crackers
-DESCRIPTION:Entrees: Strawberry Yogurt Box with Crackers\, Crispy Chicken &
-  Cheese Chef Salad
+SUMMARY:HRES: Strwbry Yogurt Box w/ Crackers / Ckn Filet
+DESCRIPTION:Entrees: Strawberry Yogurt Box with Crackers\, Chicken Filet on
+  Brioche Bun\, Roasted Turkey Tenderloin with Pan Gravy\nGrains: Whole Gra
+ in Cornbread Stuffing\, WG Garlic Breadstick\nVegetables: Homestyle Mashed
+  Potatoes\nFruits: Sliced Pears\nFresh Vegetables: Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
