@@ -8,19 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-10@holly-ridge-lunch
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:HRES: Bkd Ckn Bites / Spaghetti w/ Meat Sauce
-DESCRIPTION:Entrees: Baked Chicken Bites\, Spaghetti with Meat Sauce\, Cris
- py Chicken & Cheese Chef Salad\, Hatch Chili Queso\nGrab and go: Strawberr
- y Yogurt Box\nGrains: WG Garlic Breadstick\, Garlic Butter Dinner Roll\, W
- G Tortilla Chips\nVegetables: Savory Green Beans\, Mixed Vegetable Medley\
- nFresh Fruits: Fresh Cantaloupe
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-11@holly-ridge-lunch
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -77,9 +64,10 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:HRES: Strwbry Yogurt Box w/ Crackers / Ckn Filet
 DESCRIPTION:Entrees: Strawberry Yogurt Box with Crackers\, Chicken Filet on
-  Brioche Bun\, Roasted Turkey Tenderloin with Pan Gravy\nGrains: Whole Gra
- in Cornbread Stuffing\, WG Garlic Breadstick\nVegetables: Homestyle Mashed
-  Potatoes\nFruits: Sliced Pears\nFresh Vegetables: Fresh Baby Carrots
+  Brioche Bun\, Roasted Turkey Tenderloin with Pan Gravy\, Baked Chicken Dr
+ umstick\nGrains: Whole Grain Cornbread Stuffing\, WG Garlic Breadstick\nVe
+ getables: Homestyle Mashed Potatoes\, Savory Green Beans\nFruits: Applesau
+ ce\nFresh Vegetables: Fresh Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

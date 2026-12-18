@@ -8,19 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-10@holly-ridge-lunch
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:HRMS: Ckn Filet/Spcy / Spaghetti w/ Marin
-DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
- Brioche Bun\, Spaghetti with Marinara\, Vanilla Yogurt & Blueberry Parfait
- \nGrab and go: Hummus & String Cheese Box\nGrains: WG Garlic Breadstick\nV
- egetables: Baked Sweet Potato Fries\nFresh Fruits: Fresh Apple Slices\, Fr
- esh Sweet Apple Slices\nFresh Vegetables: Fresh Tossed Salad
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-11@holly-ridge-lunch
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
