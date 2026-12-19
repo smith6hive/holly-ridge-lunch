@@ -8,19 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-11@holly-ridge-lunch
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:HRMS: Ch/Pep Piz / Dbl Dogs / Blubry Parf
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
- all Double Dogs\, Vanilla Yogurt & Blueberry Parfait\nGrab and go: Hummus 
- & String Cheese Box\nVegetables: Mixed Vegetable Medley\nFruits: 100% Juic
- e Frozen Fruit Cup\, Watermelon\nFresh Vegetables: Fresh Tossed Salad\nCon
- diment: Hot Dog Chili
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-14@holly-ridge-lunch
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -72,10 +59,13 @@ UID:hrms-2026-12-18@holly-ridge-lunch
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:HRMS: Ch/Pep Piz / Hot Dog
+SUMMARY:HRMS: Ch/Pep Piz / Hot Dog / Blubry Parf
 DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
- all Turkey Hot Dog\nGrab and go: Hummus & String Cheese Box\nVegetables: B
- uttered Corn\, Seasoned Carrots\nFruits: Sliced Pears
+ all Turkey Hot Dog\, Vanilla Yogurt & Blueberry Parfait\, Spicy Chicken Fi
+ let on Brioche Bun\, Seasoned Beef Nachos\nGrab and go: Hummus & String Ch
+ eese Box\nVegetables: Seasoned Carrots\, Flame Roasted Corn & Jalapeno Ble
+ nd\nFruits: Sliced Pears\, 100% Apple Juice\nBreakfast Entree: Whole Grain
+  Honey Glazed Donut
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

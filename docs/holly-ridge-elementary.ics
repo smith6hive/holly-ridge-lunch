@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-11@holly-ridge-lunch
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:HRES: Ch/Pep Piz / Crspy Ckn Chef Sld / Chzbrg
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Crispy 
- Chicken & Cheese Chef Salad\, Cheeseburger on Brioche Bun\nFresh Fruits: F
- resh Sweet Apple Slices\nFresh Vegetables: Fresh Baby Carrots\, Fresh Toss
- ed Salad
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-14@holly-ridge-lunch
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -77,9 +65,8 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:HRES: Ch/Pep Piz / Strwbry Yogurt Box w/ Crackers
 DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Strawbe
- rry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nFruits:
-  100% Juice Frozen Fruit Cup\, Black Cheery\nFresh Vegetables: Fresh Baby 
- Carrots\, Fresh Tossed Salad
+ rry Yogurt Box with Crackers\nFruits: 100% Juice Frozen Fruit Cup\, Black 
+ Cheery\nFresh Vegetables: Fresh Baby Carrots\, Fresh Tossed Salad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
