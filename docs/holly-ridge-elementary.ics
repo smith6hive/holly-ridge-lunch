@@ -191,4 +191,16 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Carniva
  Cup\, Strawberry Lemonade\nFresh Vegetables: Fresh Tossed Salad
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-19@holly-ridge-lunch
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:HRES: Ch Quesa / Beef Tacos
+DESCRIPTION:Entrees: Mini Cheese Quesadillas\, Beef & Cheddar Soft Tacos\, 
+ Strawberry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\n
+ Vegetables: Flame Roasted Corn & Jalapeno Blend\, Spicy Black Beans\nFresh
+  Fruits: Fresh Anjou Pears\nCondiment: Sour Cream\, Salsa
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
