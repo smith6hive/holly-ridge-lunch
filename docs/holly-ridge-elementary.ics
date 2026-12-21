@@ -203,4 +203,16 @@ DESCRIPTION:Entrees: Mini Cheese Quesadillas\, Beef & Cheddar Soft Tacos\,
   Fruits: Fresh Anjou Pears\nCondiment: Sour Cream\, Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-20@holly-ridge-lunch
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:HRES: Bkd Ckn Bites / Rotini Marin
+DESCRIPTION:Entrees: Baked Chicken Bites\, Baked Rotini & Marinara\, Strawb
+ erry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrains
+ : WG Garlic Breadstick\nVegetables: Baked Sweet Potato Fries\nFresh Fruits
+ : Fresh Oranges\nFresh Vegetables: Fresh Tossed Salad
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

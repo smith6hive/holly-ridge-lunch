@@ -191,4 +191,16 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
  egetables: Fresh Caprese Salad\nCondiment: Hot Dog Chili
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-20@holly-ridge-lunch
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:HRMS: Ch/Pep Piz / Rotini Marin / Crspy Ckn Chef Sld
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Baked R
+ otini & Marinara\, Crispy Chicken & Cheese Chef Salad\nGrains: WG Garlic B
+ readstick\nVegetables: Baked Sweet Potato Fries\nFresh Fruits: Fresh Orang
+ es\nFresh Vegetables: Fresh Caprese Salad
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
