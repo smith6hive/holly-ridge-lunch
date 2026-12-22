@@ -8,19 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-14@holly-ridge-lunch
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:HRES: 3-Bean Chili / Strwbry Yogurt Box w/ Crackers
-DESCRIPTION:Entrees: Plant Based 3 Bean Chili with Cheddar Cheese\, Strawbe
- rry Yogurt Box with Crackers\, Baked Chicken Bites\, Vanilla Yogurt & Blue
- berry Parfait\nGrains: Fresh Baked Dinner Roll\nVegetables: Savory Green B
- eans\, Baked Crinkle Cut French Fries\nFresh Fruits: Fresh Sweet Apple Sli
- ces\, Fresh Bananas\nFresh Vegetables: Fresh Baby Carrots
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-15@holly-ridge-lunch
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -213,6 +200,18 @@ DESCRIPTION:Entrees: Baked Chicken Bites\, Baked Rotini & Marinara\, Strawb
  erry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nGrains
  : WG Garlic Breadstick\nVegetables: Baked Sweet Potato Fries\nFresh Fruits
  : Fresh Oranges\nFresh Vegetables: Fresh Tossed Salad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-21@holly-ridge-lunch
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:HRES: Hot Dog / Grld Ckn Wrap
+DESCRIPTION:Entrees: Butterball Turkey Hot Dog\, Grilled Chicken Wrap\, Str
+ awberry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nVeg
+ etables: Vegetarian Baked Beans\nFruits: 100% Fruit Blend Juice\nFresh Veg
+ etables: Creamy Coleslaw
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

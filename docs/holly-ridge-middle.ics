@@ -8,18 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-14@holly-ridge-lunch
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:HRMS: Ch/Pep Piz / Bkd Popcrn Ckn
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Baked P
- opcorn Chicken\nGrab and go: Hummus & String Cheese Box\nGrains: Fresh Bak
- ed Dinner Roll\nVegetables: Savory Green Beans\, Baked Crinkle Cut French 
- Fries\nFresh Fruits: Fresh Sweet Apple Slices
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-15@holly-ridge-lunch
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -201,6 +189,18 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Baked R
  otini & Marinara\, Crispy Chicken & Cheese Chef Salad\nGrains: WG Garlic B
  readstick\nVegetables: Baked Sweet Potato Fries\nFresh Fruits: Fresh Orang
  es\nFresh Vegetables: Fresh Caprese Salad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-21@holly-ridge-lunch
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:HRMS: Ckn Filet/Spcy / Swicy Ckn Filet
+DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
+ Brioche Bun\, Swicy Chicken Filet on Brioche Bun\, Caprese Grilled Cheese\
+ , Crispy Chicken & Cheese Chef Salad\nVegetables: Mixed Vegetable Medley\n
+ Fruits: 100% Apple Juice\nFresh Vegetables: Creamy Coleslaw
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
