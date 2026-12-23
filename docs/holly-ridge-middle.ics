@@ -8,18 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-15@holly-ridge-lunch
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:HRMS: Ckn Filet/Spcy / Swicy Ckn Filet / Blubry Parf
-DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
- Brioche Bun\, Swicy Chicken Filet on Brioche Bun\, Vanilla Yogurt & Bluebe
- rry Parfait\nGrab and go: Hummus & String Cheese Box\nVegetables: Seasoned
-  Black Beans\, Buttered Corn\nFresh Fruits: Fresh Oranges
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-16@holly-ridge-lunch
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -201,6 +189,17 @@ DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on
  Brioche Bun\, Swicy Chicken Filet on Brioche Bun\, Caprese Grilled Cheese\
  , Crispy Chicken & Cheese Chef Salad\nVegetables: Mixed Vegetable Medley\n
  Fruits: 100% Apple Juice\nFresh Vegetables: Creamy Coleslaw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-22@holly-ridge-lunch
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:HRMS: Ch/Pep Piz / Dbl Dogs / Crspy Ckn Chef Sld
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
+ all Double Dogs\, Crispy Chicken & Cheese Chef Salad\nFruits: Sliced Pears
+ \nFresh Vegetables: Fresh Tossed Salad\, Sugar Roasted Baby Carrots
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
