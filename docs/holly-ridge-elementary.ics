@@ -8,18 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-16@holly-ridge-lunch
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:HRES: Bkd Mozz Ch Sticks / Rotini w/ Marin
-DESCRIPTION:Entrees: Baked Mozzarella Cheese Sticks\, Rotini with Marinara\
- , Strawberry Yogurt Box with Crackers\, Vanilla Yogurt & Blueberry Parfait
- \nGrains: WG Garlic Breadstick\nVegetables: Marinara\nFresh Fruits: Fresh 
- Oranges\nFresh Vegetables: Fresh Baby Carrots\, Fresh Tossed Salad
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-17@holly-ridge-lunch
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217

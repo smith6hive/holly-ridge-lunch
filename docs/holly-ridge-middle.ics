@@ -8,17 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-16@holly-ridge-lunch
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:HRMS: Ch/Pep Piz / Spaghetti w/ Marin
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Spaghet
- ti with Marinara\nGrains: Fresh Baked Dinner Roll\nFresh Fruits: Fresh Man
- darin Oranges\nFresh Vegetables: Fresh Tossed Salad\, Fresh Baby Carrots
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-17@holly-ridge-lunch
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261217
