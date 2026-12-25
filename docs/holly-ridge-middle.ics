@@ -8,18 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-17@holly-ridge-lunch
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:HRMS: Ckn Filet/Spcy / Seasoned Beef Nachos
-DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
- Brioche Bun\, Seasoned Beef Nachos\nGrab and go: Hummus & String Cheese Bo
- x\nGrains: WG Tortilla Chips\nVegetables: Steamed Buttered Broccoli\, Home
- style Mashed Potatoes\nFruits: 100% Fruit Blend Juice
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2026-12-18@holly-ridge-lunch
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218

@@ -8,19 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-17@holly-ridge-lunch
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:HRES: Strwbry Yogurt Box w/ Crackers / Ckn Filet
-DESCRIPTION:Entrees: Strawberry Yogurt Box with Crackers\, Chicken Filet on
-  Brioche Bun\, Roasted Turkey Tenderloin with Pan Gravy\, Baked Chicken Dr
- umstick\nGrains: Whole Grain Cornbread Stuffing\, WG Garlic Breadstick\nVe
- getables: Homestyle Mashed Potatoes\, Savory Green Beans\nFruits: Applesau
- ce\nFresh Vegetables: Fresh Baby Carrots
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2026-12-18@holly-ridge-lunch
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
