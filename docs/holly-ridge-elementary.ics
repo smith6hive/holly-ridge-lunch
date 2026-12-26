@@ -8,17 +8,6 @@ NAME:Holly Ridge Elementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hres-2026-12-18@holly-ridge-lunch
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:HRES: Ch/Pep Piz / Strwbry Yogurt Box w/ Crackers
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Strawbe
- rry Yogurt Box with Crackers\nFruits: 100% Juice Frozen Fruit Cup\, Black 
- Cheery\nFresh Vegetables: Fresh Baby Carrots\, Fresh Tossed Salad
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hres-2027-01-04@holly-ridge-lunch
 DTSTAMP:20270104T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -185,6 +174,17 @@ SUMMARY:HRES: Ch/Pep Piz / Strwbry Yogurt Box w/ Crackers
 DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Strawbe
  rry Yogurt Box with Crackers\, Crispy Chicken & Cheese Chef Salad\nFruits:
   Sliced Peaches\nFresh Vegetables: Fresh Baby Carrots\, Fresh Tossed Salad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-25@holly-ridge-lunch
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:HRES: Ckn Dmplngs / Veggie Lo Mein
+DESCRIPTION:Entrees: Chicken & Vegetable Dumplings\, Veggie Lo Mein\nVegeta
+ bles: Ginger Glazed Carrots\, Mixed Vegetable Medley\nFruits: Diced Peache
+ s
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -8,20 +8,6 @@ NAME:Holly Ridge Middle Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:hrms-2026-12-18@holly-ridge-lunch
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:HRMS: Ch/Pep Piz / Hot Dog / Blubry Parf
-DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
- all Turkey Hot Dog\, Vanilla Yogurt & Blueberry Parfait\, Spicy Chicken Fi
- let on Brioche Bun\, Seasoned Beef Nachos\nGrab and go: Hummus & String Ch
- eese Box\nVegetables: Seasoned Carrots\, Flame Roasted Corn & Jalapeno Ble
- nd\nFruits: Sliced Pears\, 100% Apple Juice\nBreakfast Entree: Whole Grain
-  Honey Glazed Donut
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hrms-2027-01-04@holly-ridge-lunch
 DTSTAMP:20270104T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -177,6 +163,21 @@ SUMMARY:HRMS: Ch/Pep Piz / Dbl Dogs / Crspy Ckn Chef Sld
 DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
  all Double Dogs\, Crispy Chicken & Cheese Chef Salad\nFruits: Sliced Pears
  \nFresh Vegetables: Fresh Tossed Salad\, Sugar Roasted Baby Carrots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-25@holly-ridge-lunch
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:HRMS: Ch/Pep Piz / Ckn Dmplngs
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Chicken
+  & Vegetable Dumplings\, Manager's Choice Entree\nVegetables: Ginger Glaze
+ d Carrots\, Mixed Vegetable Medley\nFruits: 100% Juice Frozen Fruit Cup\, 
+ Berry America\, 100% Juice Frozen Fruit Cup\, Black Cheery\, 100% Juice Fr
+ ozen Fruit Cup\, Strawberry\, 100% Juice Frozen Fruit Cup\, Fruit Punch\, 
+ 100% Juice Frozen Fruit Cup\, Watermelon\, 100% Juice Frozen Fruit Cup\, G
+ reen Apple\, 100% Juice Frozen Fruit Cup\, Strawberry Lemonade
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
