@@ -187,4 +187,16 @@ DESCRIPTION:Entrees: Chicken & Vegetable Dumplings\, Veggie Lo Mein\nVegeta
  s
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-26@holly-ridge-lunch
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:HRES: Southwest Bean & Ch Taquitos / Nacho Ch Sauce
+DESCRIPTION:Entrees: Southwest Bean & Cheese Taquitos\, Nacho Cheese Sauce\
+ nGrains: WG Tortilla Chips\nVegetables: Buttered Corn\, Seasoned Black Bea
+ ns\nFresh Fruits: Fresh Sweet Apple Slices\, Fresh Tart Apple Slices\nCond
+ iment: Salsa\, Sour Cream
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
