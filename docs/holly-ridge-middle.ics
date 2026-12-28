@@ -193,4 +193,16 @@ DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on
  ur Cream
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-27@holly-ridge-lunch
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:HRMS: Ch/Pep Piz / Mac & Ch
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Homesty
+ le Baked Macaroni & Cheese\nGrains: WG Dinner Roll\nVegetables: Savory Gre
+ en Beans\nFresh Fruits: Fresh Anjou Pears\nFresh Vegetables: Fresh Marinat
+ ed Tomatoes
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
