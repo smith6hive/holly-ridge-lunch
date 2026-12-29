@@ -205,4 +205,17 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Homesty
  ed Tomatoes
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-28@holly-ridge-lunch
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:HRMS: Ckn Filet/Spcy / Swicy Ckn Filet / 3 Bean Chili
+DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on 
+ Brioche Bun\, Swicy Chicken Filet on Brioche Bun\, Plant Based 3 Bean Chil
+ i\nGrains: Fresh Baked Dinner Roll\nVegetables: Steamed Broccoli\nFresh Fr
+ uits: Fresh Bananas\nFresh Vegetables: Fresh Baked Potato\nCondiment: Sour
+  Cream\, Salsa
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
