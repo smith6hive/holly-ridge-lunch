@@ -218,4 +218,16 @@ DESCRIPTION:Entrees: Chicken Filet on Brioche Bun\, Spicy Chicken Filet on
   Cream\, Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hrms-2027-01-29@holly-ridge-lunch
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:HRMS: Ch/Pep Piz / Dbl Dogs
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
+ all Double Dogs\nFruits: 100% Apple Cherry Juice\, 100% Apple Juice\, 100%
+  Fruit Blend Juice\, 100% Grape Juice\, 100% Orange Juice\nFresh Vegetable
+ s: Creamy Coleslaw\, Fresh Tossed Salad\nCondiment: Hot Dog Chili
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -222,4 +222,16 @@ DESCRIPTION:Entrees: Baked Popcorn Chicken\, Plant Based 3 Bean Chili\nGrai
  , Salsa
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-01-29@holly-ridge-lunch
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:HRES: Ch/Pep Piz / Hot Dog
+DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
+ all Turkey Hot Dog\nFruits: 100% Apple Juice\, 100% Apple Cherry Juice\, 1
+ 00% Fruit Blend Juice\, 100% Grape Juice\, 100% Orange Juice\nFresh Vegeta
+ bles: Fresh Tossed Salad\, Creamy Coleslaw
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
