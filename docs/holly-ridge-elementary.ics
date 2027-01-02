@@ -234,4 +234,15 @@ DESCRIPTION:Entrees: Stuffed Crust Cheese Pizza\, Pepperoni Pizza\, Butterb
  bles: Fresh Tossed Salad\, Creamy Coleslaw
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:hres-2027-02-01@holly-ridge-lunch
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:HRES: BBQ Ckn Drumstick / Veggie Fried Rice
+DESCRIPTION:Entrees: BBQ Chicken Drumstick\, Veggie Fried Rice\nGrains: Fre
+ sh Baked Dinner Roll\nVegetables: Glazed Carrots\nFresh Vegetables: Quick 
+ Pickled Cucumber Sticks
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

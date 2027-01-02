@@ -1,17 +1,17 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "feeds": [
     {
       "name": "Holly Ridge Elementary Lunch",
       "slug": "holly-ridge-elementary",
-      "days": 19,
-      "through": "2027-01-29"
+      "days": 20,
+      "through": "2027-02-01"
     },
     {
       "name": "Holly Ridge Middle Lunch",
       "slug": "holly-ridge-middle",
-      "days": 18,
-      "through": "2027-01-29"
+      "days": 19,
+      "through": "2027-02-01"
     }
   ]
 }
